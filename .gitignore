@@ -1,0 +1,13 @@
+# Evitar subir bases de datos binarias y datasets pesados
+*.duckdb
+*.duckdb.wal
+*.db
+*.sqlite
+data/*.csv
+
+# Caché y entornos de Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.DS_Store
