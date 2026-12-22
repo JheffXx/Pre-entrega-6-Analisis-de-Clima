@@ -13,8 +13,3 @@ Proyecto analítico ligero desarrollado en Python y SQL que utiliza **DuckDB** e
 3. **Extremos históricos por estación:** Obtiene mínimos, promedios, máximos históricos y desviación estándar de temperatura y lluvia.
 4. **Filtrado complejo (Eventos extremos):** Detecta ocurrencias de calor extremo (`>= 35°C`) y tormentas intensas (`precipitación >= 15mm` y `humedad >= 80%`) aplicando `FILTER` y `HAVING`.
 
-## Instalación y Ejecución
-1. Clonar el repositorio:
-   ```bash
-   git clone <URL_DE_TU_REPOSITORIO>
-   cd <NOMBRE_DEL_REPOSITORIO>
